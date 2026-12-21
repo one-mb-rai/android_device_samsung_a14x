@@ -26,6 +26,10 @@ PRODUCT_MANUFACTURER := samsung
 
 PRODUCT_GMS_CLIENTID_BASE := android-samsung
 
+# LineageOS Updater OTA endpoint
+PRODUCT_SYSTEM_PROPERTIES += \
+    lineage.updater.uri=https://raw.githubusercontent.com/one-mb-rai/android_device_samsung_a14x/ota/a14x.json
+
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="a14xxx-user 15 AP3A.240905.015.A2 A146BXXSFDZI2 release-keys" \
     BuildFingerprint=samsung/a14xxx/a14x:15/AP3A.240905.015.A2/A146BXXSFDZI2:user/release-keys \
