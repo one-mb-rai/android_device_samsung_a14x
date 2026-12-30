@@ -1,12 +1,12 @@
 {
   "response": [
     {
-      "datetime": 1797833393,
-      "filename": "lineage-24.0-20261221-UNOFFICIAL-a14x.zip",
-      "id": "ebc9e4658018d253da95747b0ec09db4cc29094b9bddd18d5b20aff2753260e5",
+      "datetime": 1798656674,
+      "filename": "lineage-24.0-20261230-UNOFFICIAL-a14x.zip",
+      "id": "ace59ca3cc54ce5307f17be940a52b8199a653347395f51551d97bfe87d0dac0",
       "romtype": "UNOFFICIAL",
-      "size": 1126688826,
-      "url": "https://github.com/one-mb-rai/android_device_samsung_a14x/releases/download/v24.0-20261221/lineage-24.0-20261221-UNOFFICIAL-a14x.zip",
+      "size": 1126771593,
+      "url": "https://github.com/one-mb-rai/android_device_samsung_a14x/releases/download/v24.0-20261230/lineage-24.0-20261230-UNOFFICIAL-a14x.zip",
       "version": "24.0"
     }
   ]
